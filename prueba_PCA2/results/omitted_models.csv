@@ -1,0 +1,2 @@
+model,reason
+XGBoost,Not installed: No module named 'xgboost'

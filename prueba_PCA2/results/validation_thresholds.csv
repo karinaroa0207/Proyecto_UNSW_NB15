@@ -1,0 +1,3 @@
+model,representation,components,threshold_selected_on_validation,target_far_pct,accuracy_pct,precision_pct,recall_pct,f1_pct,far_pct,false_positives,false_negatives,true_positives,true_negatives,threshold
+DecisionTree,original,0,0.68,5.0,94.35969089509253,97.85754886100302,93.76597260044409,95.76807873341893,4.375,490,1488,22381,10710,0.68
+DecisionTree,pca,35,0.84,5.0,91.37129658672902,97.51082744472305,89.60995433407348,93.39359007946904,4.875,546,2480,21389,10654,0.84

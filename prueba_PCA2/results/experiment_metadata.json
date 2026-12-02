@@ -1,0 +1,89 @@
+{
+  "official_split": true,
+  "input_files_swapped_by_row_count": true,
+  "input_row_counts": {
+    "UNSW_NB15_training-set.csv": 82332,
+    "UNSW_NB15_testing-set.csv": 175341
+  },
+  "training_rows": 175341,
+  "testing_rows": 82332,
+  "predictor_count_before_encoding": 42,
+  "identifier_columns_present": [
+    "id"
+  ],
+  "excluded_columns": [
+    "attack_cat",
+    "id",
+    "label"
+  ],
+  "constant_columns_removed_using_training_only": [],
+  "raw_predictor_count": 42,
+  "random_seed": 42,
+  "validation_size": 0.2,
+  "inference_repeats": 1,
+  "numeric_predictors": [
+    "dur",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sttl",
+    "dttl",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_state_ttl",
+    "ct_dst_ltm",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "ct_src_ltm",
+    "ct_srv_dst",
+    "is_sm_ips_ports"
+  ],
+  "categorical_predictors": [
+    "proto",
+    "service",
+    "state"
+  ],
+  "encoded_feature_count": 194,
+  "selected_configuration_on_validation": "k_35",
+  "selected_components_on_validation": 35,
+  "selected_validation_f1_pct": 93.39359007946904,
+  "selected_validation_far_pct": 4.875,
+  "selected_binary_threshold": 0.84,
+  "target_far_pct": 5.0,
+  "preprocessing_fit_seconds_full_training": 1.0037740860025224,
+  "pca_fit_seconds_full_training": 3.042240735001542,
+  "validation_preprocessing_fit_seconds": 0.7700409030003357,
+  "validation_pca_fit_seconds": 3.7086265409998305,
+  "classifier_names": [
+    "DecisionTree"
+  ],
+  "omitted_models": {
+    "XGBoost": "Not installed: No module named 'xgboost'"
+  },
+  "pca_density_note": "One-hot output remains sparse for original-feature models; only PCA input is densified to float32 because centered sklearn PCA requires dense input.",
+  "records_removed": 0
+}
